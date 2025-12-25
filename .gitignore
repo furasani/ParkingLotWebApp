@@ -1,0 +1,49 @@
+# Maven target folder
+/target/
+
+# Eclipse, IntelliJ, NetBeans project files
+/.idea/
+/*.iml
+/.classpath
+/.project
+/.settings/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.swp
+*.bak
+
+# Build directories
+/out/
+/bin/
+
+# Tomcat work folder (if you used embedded Tomcat)
+/work/
+*.war
+*.ear
+
+# JetBrains IDE caches
+/.idea/
+/*.iws
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/misc.xml
+/.idea/tasks.xml
+/.idea/dictionaries/
+*.ipr
+*.iml
+*.iws
+
+# Maven specific
+.mvn/wrapper/maven-wrapper.jar
+
+# Node (if using frontend)
+node_modules/
+dist/
